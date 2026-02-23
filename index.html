@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Study Assistant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+margin:0;
+font-family:Segoe UI;
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+color:white;
+text-align:center;
+}
+nav{
+padding:20px;
+background:rgba(0,0,0,0.5);
+font-size:22px;
+}
+.hero{
+padding:100px 20px;
+}
+.hero h1{
+font-size:45px;
+}
+.features{
+background:#111;
+padding:50px;
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+.card{
+background:#222;
+padding:25px;
+width:250px;
+border-radius:10px;
+}
+footer{
+background:black;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>AI Study Assistant Chatbot</nav>
+
+<section class="hero">
+<h1>Your Smart Learning Companion</h1>
+<p>Helps with study tips, programming concepts, and exam preparation.</p>
+</section>
+
+<section class="features">
+<div class="card">
+<h3>📚 Study Tips</h3>
+</div>
+
+<div class="card">
+<h3>💻 Programming Help</h3>
+</div>
+
+<div class="card">
+<h3>⏰ Time Management</h3>
+</div>
+</section>
+
+<footer>
+© 2026 AI Study Assistant | Shahista Niyazi
+</footer>
+
+<script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "b8e91abc-69a1-42e1-aa87-6a571e369494", // The ID of this integration.
+    region: "au-syd", // The region your integration is hosted in.
+    serviceInstanceID: "271baa89-6bd7-4527-9af2-6688bfd158fc", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+</body>
+</html>
